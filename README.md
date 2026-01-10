@@ -1,9 +1,8 @@
-# customer_behavior_analysis
+# Customer_Behavior_Analysis
 
 **Overview**
 This project demonstrates an end-to-end Data Analytics workflow using Python, SQL, and Power BI.
 The goal is to extract insights from raw data by performing data loading, exploratory data analysis (EDA), data cleaning, SQL querying, and visualization, followed by presenting findings through a dashboard, report, and presentation.
-This project showcases practical skills required for a Data Analyst role.
 
 **Dataset**
 •	The dataset was loaded into Python for analysis.
@@ -12,10 +11,9 @@ This project showcases practical skills required for a Data Analyst role.
 
  **Tools & Technologies**
 •	Python (Pandas, NumPy, Matplotlib/Seaborn)
-•	SQL (PostgreSQL / MySQL / SQL Server)
+•	SQL (PostgreSQL)
 •	Power BI (Data modeling & dashboard creation)
-•	Gamma (Presentation creation)
-•	Jupyter Notebook / VS Code
+•	Jupyter Notebook
 •	Git & GitHub
 
 **Project Steps**
@@ -32,7 +30,7 @@ This project showcases practical skills required for a Data Analyst role.
 •	Standardized column names and formats.
 •	Prepared clean data for analysis and database insertion.
 4️⃣ SQL Analysis
-•	Loaded cleaned data into PostgreSQL / MySQL / SQL Server.
+•	Loaded cleaned data into PostgreSQL.
 •	Wrote SQL queries using:
 o	SELECT, WHERE, GROUP BY
 o	JOINS, subqueries
@@ -47,7 +45,6 @@ o	Trend and comparison charts
 •	Designed dashboards for easy business understanding.
 6️⃣ Reporting & Presentation
 •	Created a detailed analytical report summarizing insights.
-•	Built a presentation using Gamma to communicate findings clearly and visually.
 
 **Dashboard**
 The Power BI dashboard highlights:
